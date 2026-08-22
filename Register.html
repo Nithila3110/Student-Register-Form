@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: #918b92;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-container {
+            width: 500px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        .gender,
+        .skills {
+            margin-bottom: 15px;
+        }
+
+        .gender label,
+        .skills label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .gender input,
+        .skills input {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 25px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .register {
+            background-color: #0c169f;
+            color: white;
+        }
+
+        .reset {
+            background-color: #c73f2e;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h2>College Student Registration Form</h2>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Enter your name">
+
+            <label>Register Number</label>
+            <input type="text" name="regno" placeholder="Enter register number">
+
+            <label>Department</label>
+            <input type="text" name="department" placeholder="Enter department">
+
+            <label>Email ID</label>
+            <input type="email" name="email" placeholder="Enter email">
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter phone number">
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob">
+
+            <label>Gender</label>
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender" value="male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="female">
+                    Female
+                </label>
+            </div>
+
+            <label>Place</label>
+            <input type="text" name="place" placeholder="Enter your place">
+
+            <label>Address</label>
+            <textarea name="address" placeholder="Enter your address"></textarea>
+
+            <label>Department</label>
+            <select name="department">
+                <option value="">Select Department</option>
+                <option value="cse">Computer Science Engineering</option>
+                <option value="ece">Electronics and Communication Engineering</option>
+                <option value="eee">Electrical and Electronics Engineering</option>
+                <option value="mech">Mechanical Engineering</option>
+                <option value="civil">Civil Engineering</option>
+            </select>
+
+            <label>Skills</label>
+            <div class="skills">
+
+                <label>
+                    <input type="checkbox" name="skills" value="java">
+                    Java
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="python">
+                    Python
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="html">
+                    HTML
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="css">
+                    CSS
+                </label>
+
+                <label>
+                    <input type="checkbox" name="skills" value="javascript">
+                    JavaScript
+                </label>
+
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="register">Register</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
